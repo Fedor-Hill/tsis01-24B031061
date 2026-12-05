@@ -1,0 +1,16 @@
+{
+  "student_id": "24B031061",
+  "full_name": "Meiramkhan Alinur",
+  "group": "Tue, 16 - 19",
+  "site_url": "https://fedor-hill.github.io/Fedor-Hill/",
+  "repo_url": "https://github.com/Fedor-Hill/tsis01-24B031061",
+  "release_tag": "v1.0",
+  "vibe_platform": "Antigravity CLI (Gemini 4 Hydrogen Medium)",
+  "vibe_project_url": "https://github.com/Fedor-Hill/tsis01-24B031061",
+  "languages": ["kk", "ru", "en"],
+  "has_auth": false,
+  "known_limitations": [
+    "Static client-side contact uses mailto: and Copy to clipboard rather than a backend form endpoint.",
+    "Automated browser checks ran in headless Chromium; Firefox and physical mobile devices should be checked on the live host."
+  ]
+}

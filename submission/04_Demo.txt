@@ -1,0 +1,7 @@
+URL: https://fedor-hill.github.io/Fedor-Hill/
+Repository: https://github.com/Fedor-Hill/tsis01-24B031061
+Commit: v1.0
+Test credentials: not required
+Known limitations:
+- Static client-side architecture uses mailto: and Copy to clipboard rather than a backend form endpoint.
+- Automated checks ran locally in headless Chromium (1440x900 and 375x812) and Node.js; Firefox and physical mobile browsers should be checked on the live host.

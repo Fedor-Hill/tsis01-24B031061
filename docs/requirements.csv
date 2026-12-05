@@ -1,0 +1,27 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Present KBTU CS&S 3rd year and high school education background,high,1
+FR-02,FR,,Visitor can switch language between kk ru en and es on every main page,high,1
+FR-03,FR,,Provide safe contact email with Copy to clipboard GitHub link and privacy note,high,1
+FR-04,FR,,Present future study and career plans including internships and electronics repair,medium,1
+FR-05,FR,,Present projects and skill evidence with safe public GitHub links,high,1
+FR-06,FR,,Present completed subjects accurately without exposing grades or transcripts,medium,1
+FR-07,FR,,Provide Metro Start Screen with Live Tiles centered header title and section views,high,2
+FR-08,FR,,Present Samsung IC and Huawei certificates interests and extracurricular crafts,medium,1
+NFR-01,NFR,,Responsive desktop 3-column Metro board and 375px mobile layout with zero horizontal scroll,high,2
+NFR-02,NFR,,Usability with Light/Dark theme toggle square header controls and instant hash routing,medium,2
+NFR-03,NFR,,Accessibility with WCAG AA contrast phrasing-only buttons alt text and reduced motion,high,3
+NFR-04,NFR,,Privacy and security with zero secrets zero XSS sinks and safe external links,high,1
+NFR-05,NFR,,Performance and UTF-8 with zero external dependencies and valid Cyrillic/Kazakh text,high,1
+NFR-06,NFR,,Maintainability with separated i18n content and application controller modules,medium,1
+US-01,US,FR-02,As a visitor I want to switch between kk ru en and es from any view,high,1
+US-02,US,FR-01,As an HR recruiter or instructor I want to read KBTU education and subjects safely,high,1
+US-03,US,FR-08,As a reviewer I want to inspect certificates interests and creative crafts,medium,1
+US-04,US,FR-05,As a recruiter I want to inspect projects with safe public links,high,1
+US-05,US,FR-04,As a mentor I want to read short and medium term career plans,medium,1
+US-06,US,FR-03,As a visitor I want accessible responsive layout theme toggle and safe contact,high,2
+AC-01,AC,US-01,"Given any view, When I click data-testid lang-kk lang-ru or lang-en, Then content and html lang update in UTF-8",high,1
+AC-02,AC,US-02,"Given Education and Subjects views, When opened, Then KBTU CS&S and courses render with zero grades",high,1
+AC-03,AC,US-03,"Given Achievements and Activities views, When opened, Then Samsung IC Huawei Wayland DE and papercraft render",medium,1
+AC-04,AC,US-04,"Given Projects view, When links are checked, Then only safe GitHub URLs appear with rel=noopener noreferrer",high,1
+AC-05,AC,US-05,"Given Plans view or Next Goal live tile, When viewed, Then internships specialty role and repair plans appear",medium,2
+AC-06,AC,US-06,"Given desktop or 375px mobile, When browsing Contact Me, Then zero overflow email copy GitHub and privacy note work",high,3

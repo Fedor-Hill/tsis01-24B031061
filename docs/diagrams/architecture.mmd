@@ -1,0 +1,6 @@
+flowchart LR
+  HTML["src/index.html (Start Screen & Shell)"] --> APP["src/js/app.js (Router, LiveTiles, Theme)"]
+  CSS["src/css/styles.css (Metro Grid & Light/Dark Tokens)"] --> HTML
+  I18N["src/js/i18n.js (kk, ru, en, es)"] --> APP
+  CONTENT["src/js/content.js (8 Sections)"] --> APP
+  APP --> STORAGE["localStorage (fedor_hill_lang, portfolio_theme)"]

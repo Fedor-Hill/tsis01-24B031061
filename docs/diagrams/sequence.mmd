@@ -1,0 +1,11 @@
+sequenceDiagram
+  actor Visitor
+  participant Start as Start Screen (#home)
+  participant Router as app.js Router
+  participant View as Section View (#section-view)
+  Visitor->>Start: Click Metro tile or Language button
+  Start->>Router: Update window.location.hash / state.lang
+  Router->>View: Render cards + set centered #header-section-title
+  Visitor->>View: Click Go back
+  View->>Router: Navigate to #home
+  Router->>Start: Restore Start Screen & syncLiveTileHeights()

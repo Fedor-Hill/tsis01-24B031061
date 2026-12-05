@@ -1,0 +1,5 @@
+Source Repository: https://github.com/Fedor-Hill/tsis01-24B031061
+Live Portfolio URL: https://fedor-hill.github.io/Fedor-Hill/
+Vibe-Coding Platform: Antigravity CLI (Gemini 4 Hydrogen Medium)
+Release Tag: v1.0
+Licenses: See LICENSES.md in repository root (zero third-party frameworks or dependencies)
