@@ -7,7 +7,7 @@
   "release_tag": "v1.0",
   "vibe_platform": "Antigravity CLI (Gemini 4 Hydrogen Medium)",
   "vibe_project_url": "https://github.com/Fedor-Hill/tsis01-24B031061",
-  "languages": ["kk", "ru", "en"],
+  "languages": ["kk", "ru", "en", "es"],
   "has_auth": false,
   "known_limitations": [
     "Static client-side contact uses mailto: and Copy to clipboard rather than a backend form endpoint.",
