@@ -1,4 +1,4 @@
-# Fedor Hill — Personal Portfolio (`tsis01-24B031061`)
+# Personal Portfolio (`tsis01-24B031061`)
 
 Static, zero-dependency, 4-language (`kk`, `ru`, `en`, `es`) Windows 8.1 Metro-inspired personal portfolio website built for **TSIS #01 (Software Engineering)**.
 
