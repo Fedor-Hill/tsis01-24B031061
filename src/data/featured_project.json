@@ -1,0 +1,62 @@
+[
+  {
+    "title": {
+      "en": "Wayland DE (GTK4)",
+      "ru": "Wayland DE (GTK4)",
+      "kk": "Wayland DE (GTK4)",
+      "es": "Wayland DE (GTK4)"
+    },
+    "subtitle": {
+      "en": "Personal Wayland desktop components built with GTK4 on GNU/Linux.",
+      "ru": "Личный проект по созданию собственного окружения рабочего стола для Wayland на GTK4.",
+      "kk": "GTK4 арқылы Wayland үшін жеке жұмыс үстелі ортасын жасау жобасы.",
+      "es": "Proyecto personal para construir componentes de escritorio Wayland con GTK4 en GNU/Linux."
+    },
+    "badge": "Desktop / GTK4",
+    "accentColor": "#0078d7",
+    "tags": ["GTK4", "Wayland", "GNU/Linux"],
+    "link": "https://github.com/Fedor-Hill",
+    "linkLabel": "GitHub (@Fedor-Hill)",
+    "image": ""
+  },
+  {
+    "title": {
+      "en": "Multilingual Metro Portfolio",
+      "ru": "Мультиязычное Metro-портфолио",
+      "kk": "Көптілді Metro портфолио",
+      "es": "Portafolio Metro Multilingüe"
+    },
+    "subtitle": {
+      "en": "4-language static portfolio with Windows 8.1 live tiles & zero dependencies.",
+      "ru": "Статический сайт-портфолио на 4 языках с живыми плитками Windows 8.1 без зависимостей.",
+      "kk": "Тәуелсіздіксіз 4 тілді статикалық портфолио және Windows 8.1 тірі тақталары.",
+      "es": "Portafolio estático en 4 idiomas con live tiles estilo Windows 8.1 y cero dependencias."
+    },
+    "badge": "Web Portfolio",
+    "accentColor": "#00797b",
+    "tags": ["HTML5", "CSS3", "Vanilla JS", "i18n"],
+    "link": "https://github.com/Fedor-Hill/Fedor-Hill",
+    "linkLabel": "GitHub Repo",
+    "image": ""
+  },
+  {
+    "title": {
+      "en": "Linux & Cloud Labs",
+      "ru": "Практика Linux и Cloud",
+      "kk": "Linux және бұлттық зертханалар",
+      "es": "Prácticas Linux y Cloud"
+    },
+    "subtitle": {
+      "en": "Command-line, service administration, OpenEuler & Red Hat SysAdmin practice.",
+      "ru": "Практические задачи администрирования сервисов GNU/Linux, OpenEuler, Red Hat и облачных основ.",
+      "kk": "GNU/Linux, OpenEuler, Red Hat жүйелік әкімшілендіру және бұлттық технологиялар тәжірибесі.",
+      "es": "Prácticas de línea de comandos, administración de servicios, OpenEuler, Red Hat y bases de cloud."
+    },
+    "badge": "Infrastructure Lab",
+    "accentColor": "#2d89ef",
+    "tags": ["SysAdmin", "OpenEuler", "Red Hat", "SSH / Git"],
+    "link": "",
+    "full": true,
+    "image": ""
+  }
+]

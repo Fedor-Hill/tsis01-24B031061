@@ -7,6 +7,7 @@
     "subjects",
     "achievements",
     "activities",
+    "craft",
     "projects",
     "plans",
     "contact"
@@ -547,13 +548,6 @@
               "Exploring desktop shell design and Wayland workflows using GTK4 — learning how panels, windows, styling, and user ergonomics come together on modern GNU/Linux."
           },
           {
-            badge: "Craft & Focus",
-            badgeVariant: "rose",
-            title: "Anime Papercraft Figures",
-            text:
-              "Building multi-part 3D anime figures out of paper. It takes steady precision, spatial planning, and patience — habits that carry over directly into debugging and hardware work."
-          },
-          {
             badge: "Community",
             title: "Following Tech & Linux Discussions",
             text:
@@ -572,13 +566,6 @@
             title: "Собственное окружение рабочего стола Wayland на GTK4",
             text:
               "Экспериментирую с созданием пользовательского окружения под Wayland с использованием GTK4 — изучаю устройство панелей, интерфейсов, стилей и эргономику рабочего стола GNU/Linux."
-          },
-          {
-            badge: "Творчество",
-            badgeVariant: "rose",
-            title: "Паперкрафт (аниме-фигурки)",
-            text:
-              "Сборка объёмных аниме-фигурок из бумаги. Это занятие развивает аккуратность, пространственное мышление и усидчивость — качества, полезные при отладке и работе с техникой."
           },
           {
             badge: "Сообщество",
@@ -601,13 +588,6 @@
               "GTK4 көмегімен Wayland ортасына арналған жеке жұмыс үстелі интерфейсін жасап көру — панельдер, терезелер мен Linux эргономикасын тәжірибеде зерттеу."
           },
           {
-            badge: "Қолөнер",
-            badgeVariant: "rose",
-            title: "Паперкрафт (аниме мүсіндері)",
-            text:
-              "Қағаздан күрделі аниме мүсіндерін құрастыру. Бұл дәлдікті, кеңістіктік ойлауды және табандылықты дамытады."
-          },
-          {
             badge: "Қауымдастық",
             title: "Технологиялық жаңалықтарды бақылау",
             text:
@@ -628,19 +608,43 @@
               "Explorando el diseño de shells de escritorio y flujos de trabajo en Wayland usando GTK4: paneles, interfaces, estilos y ergonomía en GNU/Linux moderno."
           },
           {
-            badge: "Artesanía y detalle",
-            badgeVariant: "rose",
-            title: "Figuras de papercraft de anime",
-            text:
-              "Construcción de figuras 3D de anime en papel. Requiere precisión, planificación espacial y paciencia — hábitos muy útiles también en depuración y hardware."
-          },
-          {
             badge: "Comunidad",
             title: "Seguimiento de comunidades tecnológicas",
             text:
               "Lectura habitual de novedades de Linux, software libre y desarrollo en redes como Twitter/X para mantenerme al día con nuevas herramientas."
           }
         ]
+      }
+    },
+
+    craft: {
+      en: {
+        kicker: "Handmade Works",
+        title: "Creative Craft",
+        lead:
+          "A dedicated space for my handmade projects, anime papercraft figures, and physical craft builds.",
+        cards: []
+      },
+      ru: {
+        kicker: "Ручная работа",
+        title: "Творчество и крафт",
+        lead:
+          "Отдельный раздел для моих изделий ручной работы: аниме-паперкрафт, моделирование и физический крафт.",
+        cards: []
+      },
+      kk: {
+        kicker: "Қолөнер туындылары",
+        title: "Шығармашылық және қолөнер",
+        lead:
+          "Қолдан жасалған бұйымдарға, аниме паперкрафт мүсіндеріне және физикалық крафт жобаларына арналған бөлім.",
+        cards: []
+      },
+      es: {
+        kicker: "Hecho a mano",
+        title: "Artesanía Creativa",
+        lead:
+          "Un espacio dedicado a mis proyectos hechos a mano, figuras de papercraft de anime y creaciones físicas.",
+        cards: []
       }
     },
 
@@ -966,9 +970,241 @@
     }
   };
 
+  const DEFAULT_PORTFOLIO_DATA = {
+    certificates: [
+      {
+        title: {
+          en: "Samsung Innovation Campus — Coding & Programming",
+          ru: "Samsung Innovation Campus — Coding & Programming",
+          kk: "Samsung Innovation Campus — Coding & Programming",
+          es: "Samsung Innovation Campus — Coding & Programming"
+        },
+        issuer: "Samsung",
+        accentColor: "#1428a0",
+        date: "2024",
+        description: {
+          en: "Completed the Samsung Innovation Campus Coding & Programming track, strengthening structured programming logic and problem solving.",
+          ru: "Прошёл программу Samsung Innovation Campus по программированию, укрепив навыки алгоритмического мышления и разработки.",
+          kk: "Samsung Innovation Campus бағдарламалау бағытын аяқтап, алгоритмдік ойлау мен есеп шығару дағдыларын нығайттым.",
+          es: "Completé el programa Coding & Programming de Samsung Innovation Campus, fortaleciendo la lógica de programación y resolución de problemas."
+        },
+        tags: ["Coding", "Algorithms", "Problem Solving"],
+        image: ""
+      },
+      {
+        title: {
+          en: "Huawei Certificate — OpenEuler",
+          ru: "Сертификат Huawei — OpenEuler",
+          kk: "Huawei сертификаты — OpenEuler",
+          es: "Certificado Huawei — OpenEuler"
+        },
+        issuer: "Huawei",
+        accentColor: "#cf0a2c",
+        date: "2026",
+        description: {
+          en: "Studied enterprise Linux concepts, package/service management, and open-source operating system workflows on OpenEuler.",
+          ru: "Изучение архитектуры корпоративного Linux, управления пакетами, сервисами и рабочих процессов в OpenEuler.",
+          kk: "Корпоративтік Linux негіздері, пакеттер мен сервистерді басқару және OpenEuler жүйесіндегі жұмыс процестерін меңгердім.",
+          es: "Estudio de conceptos de Linux empresarial, gestión de paquetes y servicios, y flujos de trabajo en OpenEuler."
+        },
+        tags: ["OpenEuler", "Enterprise Linux", "CLI"],
+        image: ""
+      },
+      {
+        title: {
+          en: "Huawei Certificate — Cloud Technology",
+          ru: "Сертификат Huawei — Cloud Technology",
+          kk: "Huawei сертификаты — Cloud Technology",
+          es: "Certificado Huawei — Cloud Technology"
+        },
+        issuer: "Huawei",
+        accentColor: "#0078d7",
+        date: "2026",
+        description: {
+          en: "Covered core cloud architecture principles, virtualization concepts, and infrastructure services.",
+          ru: "Освоение базовых принципов облачной архитектуры, виртуализации и облачных инфраструктурных сервисов.",
+          kk: "Бұлттық архитектураның негізгі қағидалары, виртуализация және инфрақұрылымдық сервистермен таныстым.",
+          es: "Principios fundamentales de arquitectura en la nube, virtualización y servicios de infraestructura."
+        },
+        tags: ["Cloud", "Virtualization", "Infrastructure"],
+        image: ""
+      },
+      {
+        title: {
+          en: "Red Hat System Administration I (RH124)",
+          ru: "Red Hat System Administration I (RH124)",
+          kk: "Red Hat System Administration I (RH124)",
+          es: "Red Hat System Administration I (RH124)"
+        },
+        issuer: "Red Hat",
+        accentColor: "#cc0000",
+        date: "2026",
+        description: {
+          en: "Practiced Red Hat-oriented system administration tasks: users, permissions, storage, networking basics, and service maintenance.",
+          ru: "Практика системного администрирования в экосистеме Red Hat: пользователи, права доступа, хранилище, сеть и обслуживание служб.",
+          kk: "Red Hat жүйелік әкімшілендіру тәжірибесі: пайдаланушылар, рұқсаттар, сақтау жүйесі, желі негіздері және қызметтерді баптау.",
+          es: "Práctica de administración de sistemas en Red Hat: usuarios, permisos, almacenamiento, redes y mantenimiento de servicios."
+        },
+        tags: ["Red Hat", "RH124", "SysAdmin", "Linux"],
+        image: "materials/certificats/red-hat-system-administration-i-rh124-rha-ver-10.png"
+      }
+    ],
+    projects: [
+      {
+        title: {
+          en: "Wayland DE (GTK4)",
+          ru: "Wayland DE (GTK4)",
+          kk: "Wayland DE (GTK4)",
+          es: "Wayland DE (GTK4)"
+        },
+        subtitle: {
+          en: "Personal Wayland desktop components built with GTK4 on GNU/Linux.",
+          ru: "Личный проект по созданию собственного окружения рабочего стола для Wayland на GTK4.",
+          kk: "GTK4 арқылы Wayland үшін жеке жұмыс үстелі ортасын жасау жобасы.",
+          es: "Proyecto personal para construir componentes de escritorio Wayland con GTK4 en GNU/Linux."
+        },
+        badge: "Desktop / GTK4",
+        accentColor: "#0078d7",
+        tags: ["GTK4", "Wayland", "GNU/Linux"],
+        link: "https://github.com/Fedor-Hill",
+        linkLabel: "GitHub (@Fedor-Hill)",
+        image: ""
+      },
+      {
+        title: {
+          en: "Multilingual Metro Portfolio",
+          ru: "Мультиязычное Metro-портфолио",
+          kk: "Көптілді Metro портфолио",
+          es: "Portafolio Metro Multilingüe"
+        },
+        subtitle: {
+          en: "4-language static portfolio with Windows 8.1 live tiles & zero dependencies.",
+          ru: "Статический сайт-портфолио на 4 языках с живыми плитками Windows 8.1 без зависимостей.",
+          kk: "Тәуелсіздіксіз 4 тілді статикалық портфолио және Windows 8.1 тірі тақталары.",
+          es: "Portafolio estático en 4 idiomas con live tiles estilo Windows 8.1 y cero dependencias."
+        },
+        badge: "Web Portfolio",
+        accentColor: "#00797b",
+        tags: ["HTML5", "CSS3", "Vanilla JS", "i18n"],
+        link: "https://github.com/Fedor-Hill/Fedor-Hill",
+        linkLabel: "GitHub Repo",
+        image: ""
+      },
+      {
+        title: {
+          en: "Linux & Cloud Labs",
+          ru: "Практика Linux и Cloud",
+          kk: "Linux және бұлттық зертханалар",
+          es: "Prácticas Linux y Cloud"
+        },
+        subtitle: {
+          en: "Command-line, service administration, OpenEuler & Red Hat SysAdmin practice.",
+          ru: "Практические задачи администрирования сервисов GNU/Linux, OpenEuler, Red Hat и облачных основ.",
+          kk: "GNU/Linux, OpenEuler, Red Hat жүйелік әкімшілендіру және бұлттық технологиялар тәжірибесі.",
+          es: "Prácticas de línea de comandos, administración de servicios, OpenEuler, Red Hat y bases de cloud."
+        },
+        badge: "Infrastructure Lab",
+        accentColor: "#2d89ef",
+        tags: ["SysAdmin", "OpenEuler", "Red Hat", "SSH / Git"],
+        link: "",
+        full: true,
+        image: ""
+      }
+    ],
+    papercrafts: [
+      {
+        title: {
+          en: "Anime Papercraft — Figure #1",
+          ru: "Аниме-паперкрафт — Фигурка #1",
+          kk: "Аниме паперкрафт — Мүсін #1",
+          es: "Papercraft de Anime — Figura #1"
+        },
+        description: {
+          en: "Precision 3D paper modeling of anime figures as a hands-on creative hobby.",
+          ru: "Точная сборка объёмных аниме-фигурок из бумаги — тренировка усидчивости и внимания к деталям.",
+          kk: "Қағаздан көлемді аниме мүсіндерін дәлдікпен құрастыру — шыдамдылық пен ұқыптылықты дамытатын хобби.",
+          es: "Modelado 3D de precisión en papel de figuras de anime como pasatiempo creativo."
+        },
+        accentColor: "#8b2f88",
+        date: "2025",
+        tags: ["Papercraft", "3D Modeling", "Anime"],
+        image: "materials/papercrafts/photo_1.jpg"
+      },
+      {
+        title: {
+          en: "Anime Papercraft — Figure #2",
+          ru: "Аниме-паперкрафт — Фигурка #2",
+          kk: "Аниме паперкрафт — Мүсін #2",
+          es: "Papercraft de Anime — Figura #2"
+        },
+        description: {
+          en: "Multi-part paper figure assembly requiring spatial planning and steady precision.",
+          ru: "Многосоставная бумажная модель, требующая пространственного мышления и аккуратности.",
+          kk: "Кеңістіктік жоспарлау мен дәлдікті талап ететін көп бөлікті қағаз мүсін.",
+          es: "Ensamblaje de figura de papel multiparte que requiere planificación espacial y precisión."
+        },
+        accentColor: "#b4009e",
+        date: "2025",
+        tags: ["Papercraft", "Handmade", "Craft"],
+        image: "materials/papercrafts/photo_2.jpg"
+      }
+    ],
+    nextGoals: [
+      {
+        title: {
+          en: "Internship Ready",
+          ru: "Готов к стажировке",
+          kk: "Тағылымдамаға дайын",
+          es: "Listo para prácticas"
+        },
+        subtitle: {
+          en: "Seeking System Administration, DevOps, or Linux engineering internships.",
+          ru: "Ищу стажировку в системном администрировании, DevOps или Linux-инженерии.",
+          kk: "Жүйелік әкімшілендіру, DevOps немесе Linux бағытында тағылымдама іздеймін.",
+          es: "Busco prácticas en Administración de Sistemas, DevOps o ingeniería Linux."
+        },
+        accentColor: "#d80073",
+        tags: ["SysAdmin", "DevOps", "Linux"]
+      },
+      {
+        title: {
+          en: "Work in CS & Software",
+          ru: "Работа по специальности",
+          kk: "Мамандық бойынша жұмыс",
+          es: "Trabajo en Sistemas y Software"
+        },
+        subtitle: {
+          en: "Grow into a specialty role supporting Linux infrastructure and automation.",
+          ru: "Развитие в роли специалиста по Linux-инфраструктуре и автоматизации.",
+          kk: "Linux инфрақұрылымы мен автоматтандыру саласында маман ретінде өсу.",
+          es: "Crecer en un rol especializado manteniendo infraestructura Linux y automatización."
+        },
+        accentColor: "#6e32c9",
+        tags: ["CS&S", "Automation"]
+      },
+      {
+        title: {
+          en: "Electronics Repair",
+          ru: "Ремонт электроники",
+          kk: "Электроника жөндеу",
+          es: "Reparación de electrónica"
+        },
+        subtitle: {
+          en: "Build hands-on hardware diagnostics and device repair skills.",
+          ru: "Развитие практических навыков диагностики и ремонта аппаратной техники.",
+          kk: "Аппараттық диагностика мен құрылғыларды жөндеу дағдыларын дамыту.",
+          es: "Desarrollar habilidades prácticas de diagnóstico y reparación de hardware."
+        },
+        accentColor: "#008299",
+        tags: ["Hardware", "Diagnostics"]
+      }
+    ]
+  };
+
   global.PortfolioContent = {
     EMAIL: "fedor.hill69@gmail.com",
     SECTION_ORDER: SECTION_ORDER,
-    SECTIONS: SECTIONS
+    SECTIONS: SECTIONS,
+    DEFAULT_PORTFOLIO_DATA: DEFAULT_PORTFOLIO_DATA
   };
 })(window);

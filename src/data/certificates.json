@@ -1,0 +1,78 @@
+[
+  {
+    "title": {
+      "en": "Samsung Innovation Campus — Coding & Programming",
+      "ru": "Samsung Innovation Campus — Coding & Programming",
+      "kk": "Samsung Innovation Campus — Coding & Programming",
+      "es": "Samsung Innovation Campus — Coding & Programming"
+    },
+    "issuer": "Samsung",
+    "accentColor": "#1428a0",
+    "date": "2024",
+    "description": {
+      "en": "Completed the Samsung Innovation Campus Coding & Programming track, strengthening structured programming logic and problem solving.",
+      "ru": "Прошёл программу Samsung Innovation Campus по программированию, укрепив навыки алгоритмического мышления и разработки.",
+      "kk": "Samsung Innovation Campus бағдарламалау бағытын аяқтап, алгоритмдік ойлау мен есеп шығару дағдыларын нығайттым.",
+      "es": "Completé el programa Coding & Programming de Samsung Innovation Campus, fortaleciendo la lógica de programación y resolución de problemas."
+    },
+    "tags": ["Coding", "Algorithms", "Problem Solving"],
+    "image": ""
+  },
+  {
+    "title": {
+      "en": "Huawei Certificate — OpenEuler",
+      "ru": "Сертификат Huawei — OpenEuler",
+      "kk": "Huawei сертификаты — OpenEuler",
+      "es": "Certificado Huawei — OpenEuler"
+    },
+    "issuer": "Huawei",
+    "accentColor": "#cf0a2c",
+    "date": "2026",
+    "description": {
+      "en": "Studied enterprise Linux concepts, package/service management, and open-source operating system workflows on OpenEuler.",
+      "ru": "Изучение архитектуры корпоративного Linux, управления пакетами, сервисами и рабочих процессов в OpenEuler.",
+      "kk": "Корпоративтік Linux негіздері, пакеттер мен сервистерді басқару және OpenEuler жүйесіндегі жұмыс процестерін меңгердім.",
+      "es": "Estudio de conceptos de Linux empresarial, gestión de paquetes y servicios, y flujos de trabajo en OpenEuler."
+    },
+    "tags": ["OpenEuler", "Enterprise Linux", "CLI"],
+    "image": ""
+  },
+  {
+    "title": {
+      "en": "Huawei Certificate — Cloud Technology",
+      "ru": "Сертификат Huawei — Cloud Technology",
+      "kk": "Huawei сертификаты — Cloud Technology",
+      "es": "Certificado Huawei — Cloud Technology"
+    },
+    "issuer": "Huawei",
+    "accentColor": "#0078d7",
+    "date": "2026",
+    "description": {
+      "en": "Covered core cloud architecture principles, virtualization concepts, and infrastructure services.",
+      "ru": "Освоение базовых принципов облачной архитектуры, виртуализации и облачных инфраструктурных сервисов.",
+      "kk": "Бұлттық архитектураның негізгі қағидалары, виртуализация және инфрақұрылымдық сервистермен таныстым.",
+      "es": "Principios fundamentales de arquitectura en la nube, virtualización y servicios de infraestructura."
+    },
+    "tags": ["Cloud", "Virtualization", "Infrastructure"],
+    "image": ""
+  },
+  {
+    "title": {
+      "en": "Red Hat System Administration I (RH124)",
+      "ru": "Red Hat System Administration I (RH124)",
+      "kk": "Red Hat System Administration I (RH124)",
+      "es": "Red Hat System Administration I (RH124)"
+    },
+    "issuer": "Red Hat",
+    "accentColor": "#cc0000",
+    "date": "2026",
+    "description": {
+      "en": "Practiced Red Hat-oriented system administration tasks: users, permissions, storage, networking basics, and service maintenance.",
+      "ru": "Практика системного администрирования в экосистеме Red Hat: пользователи, права доступа, хранилище, сеть и обслуживание служб.",
+      "kk": "Red Hat жүйелік әкімшілендіру тәжірибесі: пайдаланушылар, рұқсаттар, сақтау жүйесі, желі негіздері және қызметтерді баптау.",
+      "es": "Práctica de administración de sistemas en Red Hat: usuarios, permisos, almacenamiento, redes y mantenimiento de servicios."
+    },
+    "tags": ["Red Hat", "RH124", "SysAdmin", "Linux"],
+    "image": "materials/certificats/red-hat-system-administration-i-rh124-rha-ver-10.png"
+  }
+]

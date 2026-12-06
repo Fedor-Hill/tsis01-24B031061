@@ -1,0 +1,38 @@
+[
+  {
+    "title": {
+      "en": "Anime Papercraft — Figure #1",
+      "ru": "Аниме-паперкрафт — Фигурка #1",
+      "kk": "Аниме паперкрафт — Мүсін #1",
+      "es": "Papercraft de Anime — Figura #1"
+    },
+    "description": {
+      "en": "Precision 3D paper modeling of anime figures as a hands-on creative hobby.",
+      "ru": "Точная сборка объёмных аниме-фигурок из бумаги — тренировка усидчивости и внимания к деталям.",
+      "kk": "Қағаздан көлемді аниме мүсіндерін дәлдікпен құрастыру — шыдамдылық пен ұқыптылықты дамытатын хобби.",
+      "es": "Modelado 3D de precisión en papel de figuras de anime como pasatiempo creativo."
+    },
+    "accentColor": "#8b2f88",
+    "date": "2025",
+    "tags": ["Papercraft", "3D Modeling", "Anime"],
+    "image": "materials/papercrafts/photo_1.jpg"
+  },
+  {
+    "title": {
+      "en": "Anime Papercraft — Figure #2",
+      "ru": "Аниме-паперкрафт — Фигурка #2",
+      "kk": "Аниме паперкрафт — Мүсін #2",
+      "es": "Papercraft de Anime — Figura #2"
+    },
+    "description": {
+      "en": "Multi-part paper figure assembly requiring spatial planning and steady precision.",
+      "ru": "Многосоставная бумажная модель, требующая пространственного мышления и аккуратности.",
+      "kk": "Кеңістіктік жоспарлау мен дәлдікті талап ететін көп бөлікті қағаз мүсін.",
+      "es": "Ensamblaje de figura de papel multiparte que requiere planificación espacial y precisión."
+    },
+    "accentColor": "#b4009e",
+    "date": "2025",
+    "tags": ["Papercraft", "Handmade", "Craft"],
+    "image": "materials/papercrafts/photo_2.jpg"
+  }
+]

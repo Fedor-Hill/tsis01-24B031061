@@ -1317,6 +1317,341 @@ body::before {
   gap: 12px;
 }
 
+/* Live Tile Image & Accent Enhancements */
+.tile-live-slide.has-bg-image {
+  padding: 10px 12px;
+  border-radius: var(--tile-radius);
+  overflow: hidden;
+}
+
+.tile-live-slide.has-accent {
+  border-left: 3px solid var(--slide-accent, rgba(255, 255, 255, 0.7));
+  padding-left: 10px;
+}
+
+.tile-slide-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.tile-slide-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to top,
+    rgba(10, 14, 20, 0.9) 0%,
+    rgba(10, 14, 20, 0.62) 55%,
+    rgba(10, 14, 20, 0.36) 100%
+  );
+  pointer-events: none;
+}
+
+.tile-slide-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tile-slide-date {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Info Card Media, Accent & Date */
+.info-card--accent {
+  border-top: 3px solid var(--card-accent, var(--accent-turquoise));
+}
+
+.info-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.info-card__date {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+}
+
+.info-card__media {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  margin-bottom: 4px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--tile-radius);
+  background-color: #0b0f14;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.info-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 180ms ease;
+}
+
+.info-card__media:hover img,
+.info-card__media:focus-visible img {
+  transform: scale(1.03);
+}
+
+/* Card Image Carousel (Extracurricular Papercraft) */
+.card-carousel {
+  position: relative;
+  width: 100%;
+  margin-bottom: 4px;
+}
+
+.card-carousel__viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--tile-radius);
+  background-color: #0b0f14;
+  overflow: hidden;
+}
+
+.card-carousel__slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  transform: translateY(100%);
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.card-carousel__slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 180ms ease;
+}
+
+.card-carousel__slide:hover img,
+.card-carousel__slide:focus-visible img {
+  transform: scale(1.03);
+}
+
+.card-carousel__slide.is-active {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.card-carousel__slide.is-animating {
+  transition:
+    transform 560ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 420ms ease;
+}
+
+.card-carousel__slide.is-leaving-up {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+
+.card-carousel__slide.is-leaving-down {
+  transform: translateY(100%);
+  opacity: 0;
+}
+
+.card-carousel__slide.is-entering-from-bottom {
+  transform: translateY(100%);
+  opacity: 0;
+}
+
+.card-carousel__slide.is-entering-from-top {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+
+.card-carousel__dots {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  background-color: rgba(10, 14, 20, 0.65);
+}
+
+.card-carousel__dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.42);
+  cursor: pointer;
+  transition: transform 160ms ease, background-color 160ms ease;
+}
+
+.card-carousel__dot.is-active {
+  background-color: #ffffff;
+  transform: scale(1.2);
+}
+
+/* Media Lightbox Modal */
+body.has-lightbox {
+  overflow: hidden;
+}
+
+.media-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.media-lightbox[hidden] {
+  display: none;
+}
+
+.media-lightbox__backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(6, 9, 13, 0.86);
+}
+
+.media-lightbox__dialog {
+  position: relative;
+  z-index: 1;
+  max-width: min(920px, 94vw);
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.media-lightbox__stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  max-width: 100%;
+}
+
+.media-lightbox__img {
+  display: block;
+  max-width: min(820px, 80vw);
+  max-height: calc(90vh - 76px);
+  border-radius: var(--tile-radius);
+  border: 1px solid var(--border-strong);
+  background-color: #0b0f14;
+  object-fit: contain;
+}
+
+.media-lightbox__nav {
+  flex: 0 0 auto;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.75);
+  background-color: rgba(22, 27, 34, 0.85);
+  color: #ffffff;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.media-lightbox__nav:hover {
+  background-color: var(--accent-turquoise);
+  border-color: #ffffff;
+}
+
+.media-lightbox__nav[hidden] {
+  display: none;
+}
+
+.media-lightbox__footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.media-lightbox__caption {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-align: center;
+}
+
+.media-lightbox__counter {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.75);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.media-lightbox__counter[hidden] {
+  display: none;
+}
+
+.media-lightbox__close {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  background-color: #161b22;
+  color: #ffffff;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.media-lightbox__close:hover {
+  background-color: #cc0000;
+}
+
 /* Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
   *,

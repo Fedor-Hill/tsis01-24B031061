@@ -1,0 +1,50 @@
+[
+  {
+    "title": {
+      "en": "Internship Ready",
+      "ru": "Готов к стажировке",
+      "kk": "Тағылымдамаға дайын",
+      "es": "Listo para prácticas"
+    },
+    "subtitle": {
+      "en": "Seeking System Administration, DevOps, or Linux engineering internships.",
+      "ru": "Ищу стажировку в системном администрировании, DevOps или Linux-инженерии.",
+      "kk": "Жүйелік әкімшілендіру, DevOps немесе Linux бағытында тағылымдама іздеймін.",
+      "es": "Busco prácticas en Administración de Sistemas, DevOps o ingeniería Linux."
+    },
+    "accentColor": "#d80073",
+    "tags": ["SysAdmin", "DevOps", "Linux"]
+  },
+  {
+    "title": {
+      "en": "Work in CS & Software",
+      "ru": "Работа по специальности",
+      "kk": "Мамандық бойынша жұмыс",
+      "es": "Trabajo en Sistemas y Software"
+    },
+    "subtitle": {
+      "en": "Grow into a specialty role supporting Linux infrastructure and automation.",
+      "ru": "Развитие в роли специалиста по Linux-инфраструктуре и автоматизации.",
+      "kk": "Linux инфрақұрылымы мен автоматтандыру саласында маман ретінде өсу.",
+      "es": "Crecer en un rol especializado manteniendo infraestructura Linux y automatización."
+    },
+    "accentColor": "#6e32c9",
+    "tags": ["CS&S", "Automation"]
+  },
+  {
+    "title": {
+      "en": "Electronics Repair",
+      "ru": "Ремонт электроники",
+      "kk": "Электроника жөндеу",
+      "es": "Reparación de electrónica"
+    },
+    "subtitle": {
+      "en": "Build hands-on hardware diagnostics and device repair skills.",
+      "ru": "Развитие практических навыков диагностики и ремонта аппаратной техники.",
+      "kk": "Аппараттық диагностика мен құрылғыларды жөндеу дағдыларын дамыту.",
+      "es": "Desarrollar habilidades prácticas de diagnóstico y reparación de hardware."
+    },
+    "accentColor": "#008299",
+    "tags": ["Hardware", "Diagnostics"]
+  }
+]
