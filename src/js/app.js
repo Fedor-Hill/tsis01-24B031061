@@ -42,7 +42,7 @@
     sectionShell: document.getElementById("section-shell"),
     srAnnouncer: document.getElementById("sr-announcer"),
     liveTileEls: Array.from(document.querySelectorAll("[data-live-tile]")),
-    tileTriggers: Array.from(document.querySelectorAll("[data-section], [data-open-section]"))
+    tileTriggers: Array.from(document.querySelectorAll("button[data-section], [data-open-section]"))
   };
 
   const LIVE_TILE_CONFIG = {
@@ -1070,6 +1070,9 @@
   }
 
   function navigateTo(targetView, triggerEl) {
+    if (targetView !== "home" && !Content.SECTION_ORDER.includes(targetView)) {
+      return;
+    }
     if (triggerEl && targetView !== "home") {
       state.lastTriggerEl = triggerEl;
     }
